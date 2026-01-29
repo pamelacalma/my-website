@@ -1,0 +1,126 @@
+.resume {
+  display: flex;                   
+  max-width: 900px;       
+  margin: 0 auto;          
+  padding: 20px 0;
+}
+
+.sidebar-resume {
+  flex: 0 0 250px;           
+  background: #172130;
+  color: #F9FAFB;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.sidebar-resume .profile-pic {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  border: 4px solid #3B82F6;
+  overflow: hidden;
+}
+
+.sidebar-resume .profile-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sidebar-resume .name {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #3B82F6;
+  margin-bottom: 5px;
+}
+
+.sidebar-resume .title {
+  text-align: center;
+  color: #CBD5E1;
+  margin-bottom: 20px;
+}
+
+.sidebar-resume .section {
+  margin-bottom: 20px;
+}
+
+.sidebar-resume .section h3 {
+  color: #93C5FD;
+  border-bottom: 2px solid #93C5FD;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.sidebar-resume .section ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.sidebar-resume .skill {
+  margin-bottom: 10px;
+}
+
+.bar, .fill {
+  height: 6px;
+  border-radius: 10px;
+}
+
+.bar {
+  background: #444;
+  margin-top: 4px;
+}
+
+.fill {
+  background: #93C5FD;
+}
+
+.w70 { width: 70%; }
+.w40 { width: 40%; }
+.w55 { width: 55%; }
+
+.content-resume {
+  flex: 1;                   
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 10px;
+  color: #222;
+}
+
+.content-resume .block {
+  margin-bottom: 25px;
+}
+
+.content-resume .block h2 {
+  color: #2563EB;
+  border-bottom: 2px solid #2563EB;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.content-resume .block p {
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.job h3 {
+  font-size: 16px;
+  margin-bottom: 3px;
+  color: #111827;
+}
+
+.job .meta {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.job ul {
+  padding-left: 18px;
+}
+
+.job li {
+  font-size: 14px;
+  line-height: 1.5;
+}

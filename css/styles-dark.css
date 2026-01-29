@@ -1,0 +1,147 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 300px;
+  min-width: 300px;
+  height: 100vh;
+  background-color: #000;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+  flex-shrink: 0;
+}
+
+.profile-image img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #3B82F6;
+  margin-bottom: 15px;
+}
+
+.sidebar h2 {
+  margin: 0 0 10px 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #3B82F6;
+}
+
+.sidebar p {
+  margin: 0 0 20px 0;
+  font-size: 0.9rem;
+  color: #CBD5E1;
+}
+
+.sidebar nav {
+  width: 100%;
+}
+
+.sidebar nav a {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 12px 0;
+  color: #CBD5E1;
+  text-decoration: none;
+  font-weight: 600;
+  border-left: 4px solid transparent;
+  transition: background-color 0.2s, border-left-color 0.2s;
+}
+
+.sidebar nav a:hover {
+  background-color: #334155;
+  border-left-color: #3B82F6;
+  color: white;
+}
+
+.page-content {
+  flex: 1;
+  height: 100vh;
+  overflow-y: auto;
+  padding: 40px;
+  max-width: calc(100vw - 300px);
+  box-sizing: border-box;
+  background-color: #1F2937;
+  color: #F9FAFB;
+}
+
+.page-title {     
+  margin: 0;           
+  text-align: center; 
+  display: flex;
+  justify-content: center;
+  height: 100px;  
+  color: #3B82F6;     
+}
+
+.page-content.about p,.page-content.education p {
+  font-size: 1.1rem;
+  max-width: 700px;
+  line-height: 1.6;
+}
+
+.school {
+  background-color: #111827;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 10px 20px rgb(99 102 241 / 0.3);
+}
+
+.school img {
+  width: 140px;
+  border-radius: 8px;
+  margin-right: 20px;
+  box-shadow: 0 5px 15px rgb(99 102 241 / 0.5);
+}
+
+.school-info h2 {
+  margin: 0 0 8px 0;
+}
+
+.references .ref-container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.ref-block {
+  background-color: #111827;
+  padding: 20px 30px;
+  margin-bottom: 20px;
+  border-left: 8px solid #3B82F6;
+  box-shadow: 0 8px 12px rgb(59 130 246 / 0.3);
+}
+
+.ref-block .name {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.ref-block .role {
+  font-style: italic;
+  color: #93C5FD;
+}
+
+.ref-footer {
+  text-align: center;
+  margin-top: 40px;
+  font-style: italic;
+  color: #60A5FA;
+}
